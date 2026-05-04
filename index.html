@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo de Educação Digital - 9º Ano - Mesquita</title>
+    <style>
+        :root {
+            --blue-primary: #004a8d;
+            --blue-dark: #003366;
+            --accent-gold: #f29400;
+            --light-gray: #f4f4f4;
+            --white: #ffffff;
+            --text-dark: #333333;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--light-gray);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--blue-primary);
+            color: var(--white);
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 5px solid var(--accent-gold);
+        }
+
+        .dev-info {
+            font-size: 0.9rem;
+            margin-top: 10px;
+            background: var(--blue-dark);
+            padding: 10px;
+            display: inline-block;
+            border-radius: 5px;
+        }
+
+        nav {
+            background: var(--blue-dark);
+            padding: 10px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            color: var(--blue-primary);
+            border-bottom: 2px solid var(--blue-primary);
+            padding-bottom: 10px;
+            margin-top: 40px;
+            text-transform: uppercase;
+        }
+
+        .skill-card {
+            background: var(--white);
+            border-left: 5px solid var(--accent-gold);
+            margin-bottom: 30px;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .skill-code {
+            font-weight: bold;
+            color: var(--blue-dark);
+            background: #eef2f7;
+            padding: 5px 10px;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .explanation {
+            font-style: italic;
+            background: #f9f9f9;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+
+        .activities-box {
+            background-color: #fffde7;
+            border: 1px solid #ffe57f;
+            padding: 15px;
+            margin-top: 15px;
+        }
+
+        .activities-box h4 {
+            margin-top: 0;
+            color: #827717;
+        }
+
+        .link-button {
+            display: inline-block;
+            background-color: var(--blue-primary);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .link-button:hover {
+            background-color: var(--blue-dark);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: var(--blue-dark);
+            color: white;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Matriz Curricular: 9º Ano</h1>
+    <p>Educação Digital e Pensamento Computacional - Mesquita/RJ</p>
+    <div class="dev-info">
+        Desenvolvedora: Verônica Silveira | e-mail: dacostaveronica19@gmail.com
+    </div>
+</header>
+
+<nav>
+    <a href="#pensamento">Pensamento Computacional</a>
+    <a href="#mundo">Mundo Digital</a>
+    <a href="#cultura">Cultura Digital</a>
+    <a href="#erer">Relações Étnico-Raciais</a>
+</nav>
+
+<div class="container">
+
+    <!-- EIXO: PENSAMENTO COMPUTACIONAL -->
+    <h2 id="pensamento" class="section-title">Eixo: Pensamento Computacional</h2>
+
+    <div class="skill-card">
+        <span class="skill-code">EF09C001</span>
+        <h3>Programação usando grafos e árvores</h3>
+        <p><strong>Habilidade:</strong> Criar soluções de problemas para os quais seja adequado o uso de árvores e grafos para descrever e automatizar informações.</p>
+        <div class="explanation">
+            <strong>Explicação:</strong> Grafos representam objetos e relacionamentos (redes sociais, mapas). Árvores são grafos com elementos organizados hierarquicamente (organogramas, árvores genealógicas).
+        </div>
+        <p><strong>Exemplo Prático:</strong> Algoritmo para encontrar caminhos em um mapa entre duas cidades ou achar filhos numa árvore genealógica.</p>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>O Labirinto de Fita:</strong> Criar nós (vértices) e caminhos (arestas) no chão com fita crepe. Os alunos devem criar um "algoritmo" de passos para achar o caminho mais curto entre dois pontos.</li>
+                <li><strong>Árvore Genealógica da Turma:</strong> Desenhar no quadro uma estrutura hierárquica baseada em meses de nascimento e idades para explicar a estrutura de uma "árvore de decisão".</li>
+                <li><strong>Grafo do Aperto de Mão:</strong> Um aluno cumprimenta dois, que cumprimentam mais dois. Desenhar a rede de contatos no quadro para ilustrar a propagação em um grafo.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-code">EF09CO02</span>
+        <h3>Projetos com programação</h3>
+        <p><strong>Habilidade:</strong> Construir soluções computacionais selecionando as estruturas de dados adequadas.</p>
+        <div class="explanation">
+            <strong>Explicação:</strong> Analisar a proposição de um programa e identificar se ele exige vetores, matrizes, listas ou árvores para estruturar seus valores.
+        </div>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Cardápio Computacional:</strong> Apresentar problemas do dia a dia escolar (ex: organizar fila da merenda vs. organizar livros na biblioteca). Alunos devem debater qual estrutura (Pilha, Fila, Lista) é melhor para cada caso.</li>
+                <li><strong>Simulação de Banco de Dados:</strong> Usar caixas de sapato etiquetadas. Uma guarda "Variáveis", outra "Listas". Os alunos recebem dados impressos e devem guardá-los na caixa (estrutura) correta.</li>
+                <li><strong>Desenho Coordenado:</strong> Alunos manipulam uma matriz de papel quadriculado onde as coordenadas e cores lidas em voz alta formam um "pixel art".</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-code">EF09C003</span>
+        <h3>Autômatos e linguagens baseadas em eventos</h3>
+        <p><strong>Habilidade:</strong> Usar autômatos para descrever comportamentos de forma abstrata através de linguagens baseadas em eventos.</p>
+        <div class="explanation">
+            <strong>Explicação:</strong> Modelar sistemas orientados por eventos (clique de mouse, sensores) mapeando estados e transições antes de programar, útil para robótica.
+        </div>
+        <p><strong>Exemplo Prático:</strong> Modelar o comportamento de um robô acionado por sensores.</p>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Máquina de Estados Humana:</strong> Definir estados no chão (Dormindo, Andando, Parado). O professor dita "Eventos" (Tocou Sinal, Viu Obstáculo) e o aluno pula para o estado correspondente.</li>
+                <li><strong>Robô de Olhos Vendados:</strong> Um aluno é o robô. Os "eventos" são toques no ombro (ombro direito = vire 90º). Demonstra como o sistema reage estritamente ao evento recebido.</li>
+                <li><strong>Fluxograma de Eventos:</strong> Desenhar no quadro o funcionamento de um semáforo de trânsito em forma de autômato finito, definindo o tempo como o evento de transição.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-code">EF09COMESQ01</span>
+        <h3>Grafos e Árvores de Influência Social</h3>
+        <p><strong>Habilidade:</strong> Utilizar grafos e árvores para modelar redes de influência e hierarquias de movimentos negros e indígenas em Mesquita.</p>
+        <div class="explanation">
+            <strong>Explicação:</strong> Grafos representam o capital social e a força das coalizões comunitárias que resistem ao racismo institucional no território.
+        </div>
+        <p><strong>Exemplo Prático:</strong> Construir um grafo conectando associações e coletivos de arte para achar pontos centrais de articulação.</p>
+        <a href="https://dacostaveronica19-cpu.github.io/dicro-mesquita/" class="link-button" target="_blank">Acessar: Maria Eduarda Conhece Dicró</a>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Teia de Lideranças:</strong> Escrever nomes de lideranças e associações locais em post-its. Ligar com barbantes as instituições que colaboram entre si para visualizar o "nó" mais forte.</li>
+                <li><strong>Árvore de Raízes Comunitárias:</strong> Desenhar uma árvore onde as raízes são os conhecimentos ancestrais e os galhos são as ações comunitárias atuais em Mesquita.</li>
+                <li><strong>Mapeamento do Capital Social:</strong> Alunos entrevistam familiares para descobrir a quem recorrem quando o bairro tem problemas (vizinho, igreja, associação), desenhando um grafo de influência no quadro.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- EIXO: MUNDO DIGITAL -->
+    <h2 id="mundo" class="section-title">Eixo: Mundo Digital</h2>
+
+    <div class="skill-card">
+        <span class="skill-code">EF09C004</span>
+        <h3>Segurança cibernética e Malwares</h3>
+        <p><strong>Habilidade:</strong> Compreender o funcionamento de malwares e outros ataques cibernéticos.</p>
+        <div class="explanation">
+            <strong>Explicação:</strong> Entender vírus, worms, spywares, trojans e ransomwares, como entram no dispositivo e os danos que causam (lentidão, roubo de dados).
+        </div>
+        <p><strong>Exemplo Prático:</strong> Analisar casos emblemáticos históricos (Brain, Worm Morris, miniDuck).</p>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Teatro do Cavalo de Tróia:</strong> Simular a entrega de um presente (arquivo aparentemente inofensivo) que "abre as portas" da sala para outros alunos entrarem bagunçando as carteiras.</li>
+                <li><strong>Detetive de Anexos:</strong> Imprimir simulações de e-mails. Os alunos devem analisar o remetente, o senso de urgência e o formato do anexo para identificar qual é o vírus disfarçado.</li>
+                <li><strong>O Pega-pega do Worm:</strong> Simular como um worm se espalha em rede: um aluno infectado encosta em dois, que encostam em quatro, sem precisarem ser executados ativamente.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-code">EF09C005</span>
+        <h3>Criptografia e Transmissão de Dados</h3>
+        <p><strong>Habilidade:</strong> Analisar técnicas de criptografia para armazenamento e transmissão de dados.</p>
+        <div class="explanation">
+            <strong>Explicação:</strong> Processo de tornar uma mensagem ilegível para todos, exceto o destinatário. Fundamental para transações financeiras e comunicação sigilosa.
+        </div>
+        <p><strong>Exemplo Prático:</strong> Discutir a Segunda Guerra Mundial e usar algoritmos simples para trocar mensagens codificadas em sala.</p>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Roda de Cifra de César:</strong> Criar dois discos de papelão sobrepostos com o alfabeto. Girar o disco interno para criar um padrão de substituição e trocar bilhetes codificados.</li>
+                <li><strong>O Interceptador:</strong> Dois alunos tentam enviar uma mensagem passando por um "roteador" (outro aluno) que tenta ler a mensagem. Demonstrar como a criptografia frustra a interceptação.</li>
+                <li><strong>Código Oculto no Livro:</strong> Criar um protocolo onde a chave é um livro da biblioteca. A mensagem é composta apenas por "Página, Linha, Palavra".</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-code">EF09COMESQ02</span>
+        <h3>Segurança Cibernética e Proteção Comunitária</h3>
+        <p><strong>Habilidade:</strong> Compreender ataques de engenharia social e desenvolver proteção digital para lideranças comunitárias de Mesquita.</p>
+        <div class="explanation">
+            <strong>Explicação:</strong> A segurança técnica é vital para a sobrevivência política, pois vazamentos de dados podem perseguir ativistas e populações vulneráveis.
+        </div>
+        <p><strong>Exemplo Prático:</strong> Simulação de análise de phishing contra associações e criar um manual de 'Primeiros Socorros Digitais'.</p>
+        <a href="https://dacostaveronica19-cpu.github.io/seguranca-digital/" class="link-button" target="_blank">Acessar: Maria Eduarda e Geminiana</a>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Laboratório de Engenharia Social:</strong> Roleplay onde um aluno finge ser um funcionário da prefeitura ligando para outro aluno (liderança) tentando extrair dados do coletivo usando urgência e intimidação.</li>
+                <li><strong>Cartilha de Bolso:</strong> Produção manual, com papel e caneta, de uma cartilha ilustrada ensinando moradores mais velhos a não clicarem em links falsos de benefícios governamentais no WhatsApp.</li>
+                <li><strong>Debate: Privacidade é Segurança:</strong> Discussão sobre por que a localização em tempo real ou exposição de rotinas de ativistas em redes sociais pode ser perigosa.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- EIXO: CULTURA DIGITAL -->
+    <h2 id="cultura" class="section-title">Eixo: Cultura Digital</h2>
+
+    <div class="skill-card">
+        <span class="skill-code">EF09CO06 / EF09COMESQ03</span>
+        <h3>Cidadania Digital e Problemas Locais</h3>
+        <p><strong>Habilidade:</strong> Auditar problemas sociais de Mesquita a partir de ambientes digitais, propondo soluções éticas.</p>
+        <div class="explanation">
+            <strong>Explicação:</strong> Utilizar dados públicos, portais de transparência ou fóruns para diagnosticar falhas nos serviços públicos e propor soluções sem reproduzir vieses discriminatórios.
+        </div>
+        <p><strong>Exemplo Prático:</strong> Protótipo de aplicativo para denúncia de lixo ou falta de iluminação com garantia de anonimato.</p>
+        <a href="https://dacostaveronica19-cpu.github.io/cidadania-acao/" class="link-button" target="_blank">Acessar: Cidadania é ação</a>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>App de Papelão (Wireframe):</strong> Usar folhas de papel ou papelão desenhando as telas (interfaces) de um aplicativo que ajudaria a reportar vazamentos de água na rua.</li>
+                <li><strong>Mural da Transparência:</strong> Analisar reportagens impressas locais ou dados do IBGE trazidos pelo professor, construindo um grande gráfico de barras físico no mural da sala sobre um problema do município.</li>
+                <li><strong>Fórum Analógico:</strong> Instalar uma "Caixa de Fórum" na sala. Alunos escrevem reclamações anônimas estruturadas sobre o bairro. Na sexta-feira, o "moderador" lê e a sala debate soluções lógicas.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-code">EF09C007 / EF09CO08</span>
+        <h3>Impacto Socioeconômico e Desigualdade</h3>
+        <p><strong>Habilidade:</strong> Avaliar implicações políticas, socioambientais e no mundo do trabalho, discutindo a distribuição desigual de recursos de computação.</p>
+        <div class="explanation">
+            <strong>Explicação:</strong> Refletir sobre como a tecnologia cria e extingue profissões, e como o custo de aquisição (quem pode comprar) gera problemas de equidade, poder e pobreza.
+        </div>
+        <p><strong>Exemplo Prático:</strong> Estudo de profissões extintas vs. novas, e painéis comparando os custos de tecnologias e o impacto no cotidiano.</p>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Cemitério e Berçário de Profissões:</strong> Cartazes no quadro. Os alunos listam profissões que desapareceram pela automação (ex: telefonista) e especulam novas profissões do futuro baseadas em IA e robótica.</li>
+                <li><strong>Orçamento Familiar Fictício:</strong> Entregar uma renda mensal hipotética baseada na realidade local e pedir que decidam prioridades. Discutir por que a compra de um computador muitas vezes é preterida e como isso afeta a escolaridade.</li>
+                <li><strong>A Corrida Desigual:</strong> Uma dinâmica onde alguns alunos dão dois passos à frente se tiverem "internet banda larga" (simulação) e um passo atrás se dependerem de "dados limitados", ilustrando fisicamente a vantagem competitiva tecnológica.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-code">EF09C009 / EF09CO10</span>
+        <h3>Direitos Autorais e Qualidade da Informação</h3>
+        <p><strong>Habilidade:</strong> Compreender ética e direitos autorais (pirataria) e avaliar veracidade, credibilidade e relevância da informação (Fake News).</p>
+        <div class="explanation">
+            <strong>Explicação:</strong> Refletir sobre pirataria, uso de imagem, e ser capaz de identificar o propósito de uma informação e se ela é verídica (checagem de fatos).
+        </div>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>O Tribunal da Pirataria:</strong> Dividir a turma. Uma parte defende o acesso livre à cultura por quem não tem renda; a outra defende o pagamento ao artista. Um juiz e júri decidem os argumentos mais sólidos.</li>
+                <li><strong>Laboratório de Fake News:</strong> O professor entrega três "notícias" impressas (duas falsas absurdas mas com formato sério, uma verdadeira). Os alunos usam checklist de critérios (Fonte? Data? Autoria?) para achar as falsas.</li>
+                <li><strong>Autoria e Créditos:</strong> Um aluno desenha algo, outro copia por cima e diz que é seu. Utilizar a encenação para explicar o conceito de apropriação e a necessidade de citar as fontes em trabalhos escolares.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- EIXO: ERER -->
+    <h2 id="erer" class="section-title">Eixo: Relações Étnico-Raciais e Tecnologias</h2>
+
+    <div class="skill-card">
+        <span class="skill-code">EF09ERERMESQ01</span>
+        <h3>Equidade, Acesso e Poder na Economia Digital</h3>
+        <p><strong>Habilidade:</strong> Analisar a exclusão digital em Mesquita sob a ótica racial e como a falta de recursos aprofunda hierarquias sociais.</p>
+        <div class="explanation">
+            <strong>Explicação:</strong> Entender a "Divisão Racial do Trabalho Digital" e como a falta de conectividade em bairros periféricos bloqueia a cidadania plena.
+        </div>
+        <p><strong>Exemplo Prático:</strong> Mapear lan houses, Wi-Fi gratuito e posse de dispositivos, cruzando com dados étnicos do IBGE local.</p>
+        <a href="https://dacostaveronica19-cpu.github.io/desigualdade-digital/" class="link-button" target="_blank">Acessar: Maria Eduarda e o mapeamento da desigualdade digital</a>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Mapa Térmico da Exclusão:</strong> Usar lápis de cor vermelho e azul num mapa de papel de Mesquita. Pintar de azul bairros centrais e de vermelho as periferias com base na percepção dos alunos sobre sinal de internet e acesso a dispositivos.</li>
+                <li><strong>Censo Escolar Desplugado:</strong> Alunos constroem e aplicam um questionário anônimo na própria escola sobre acesso à internet em casa (Tem PC? Usa só celular pré-pago?), tabulando os dados no quadro.</li>
+                <li><strong>Debate: Internet como Direito:</strong> Discutir se o acesso à internet de qualidade deveria ser considerado um direito básico humano (como água e luz) para evitar a segregação racial e econômica no mercado de trabalho.</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Currículo de Mesquita - Secretaria Municipal de Educação</p>
+    <p>Desenvolvido por Verônica Silveira</p>
+</footer>
+
+</body>
+</html>
